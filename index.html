@@ -1,0 +1,132 @@
+songs = [("当たって砕けろ", 80),("この道を歩ける", 188),("その道を歩けることに", 201),("運命の羅針盤", 193),("時間管理局2", 217),("時間管理局", 154),("刃の先に", 148),("伝説のマジシャン", 100),("届かない星", 66),("ホープブレイカー", 115),("シャインイーター", 88),("壊し唸る神狂", 79),("世界を照らす光", 91),("好きだけど", 82),("キチガイだから", 59),("虚残の剣", 107),("Lach nur mit", 64),("Ein kleiner Quatsch", 72),("Warm und Weiß (1:53)", 101),("Warm und Weiß (1:46)", 111),("つーんつん", 65),("宇宙の球拾い", 90),("君の明日を僕に預けて", 92),("息をしよう", 35),("あと一歩だけ", 28),("心青信号", 189),("快晴です", 277),("俺らトリチー", 427),("初代魔王", 279),("伝説の妖精", 338),("伝説の妖怪", 88),("物理的に (2:51)", 71),("物理的に (2:53)", 64),("手遅れ...？", 78),("輝く星 男声", 119),("輝く星", 62),("問いかける間に輝く星", 71),("問いかける星", 52),("廃れた日常", 56),("Get everyday life (1:19)", 149),("Get everyday life (1:17)", 55),("泣いていた日々 (1:59)", 62),("希望？ Ver.1", 72),("希望？ Ver.1.1", 71),("希望？ Ver.0", 96),("泣いていた日々Ver.1.1", 65),("泣いていた日々Ver. 1", 75),("過ぎ行く日々", 44),("泣いていた日々 (3:34)", 31),
+]
+top10 = sorted(songs, key=lambda x: x[1], reverse=True)[:10]print("count:", len(songs))print("sum:", sum(x[1] for x in songs))for i, (t, p) in enumerate(top10, 1):print(i, t, p)
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アギドの自己紹介ページ</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      line-height: 1.8;
+      color: #333;
+      max-width: 650px;
+      margin: 0 auto;
+      padding: 24px 16px;
+      background-color: #f9f9fb;
+    }
+    .card {
+      background: #fff;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    h1 {
+      font-size: 1.5rem;
+      border-bottom: 2px solid #4a5568;
+      padding-bottom: 8px;
+      margin-top: 0;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 28px;
+      color: #2d3748;
+      border-left: 4px solid #4a5568;
+      padding-left: 10px;
+    }
+    .highlight {
+      color: #d9534f;
+      font-weight: bold;
+    }
+    ul {
+      background: #f1f5f9;
+      padding: 16px 20px 16px 36px;
+      border-radius: 8px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .stats-grid {
+      display: flex;
+      gap: 10px;
+      margin: 16px 0;
+      text-align: center;
+    }
+    .stat-box {
+      flex: 1;
+      background: #f1f5f9;
+      padding: 12px 8px;
+      border-radius: 8px;
+    }
+    .stat-label {
+      font-size: 0.8rem;
+      color: #4a5568;
+      display: block;
+    }
+    .stat-value {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #1a202c;
+    }
+    .date {
+      text-align: right;
+      font-size: 0.9rem;
+      color: #718096;
+      margin-top: 24px;
+    }
+    a {
+      color: #2b6cb0;
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>どうもアギドというものです</h1>
+    <p>これは僕の自己紹介ページとなっております。<br>
+    「アギド」を「アギト」と間違える人がおりますので、ちょっとくらい違うんだよってのをわかりやすくしたいところですね。</p>
+
+    <h2>簡単な現情報 ⤵︎</h2>
+    <ul>
+      <li><strong>名前、ニックネーム：</strong>アギド、アギちゃん<br>
+      主に「アギド」という名前で活動しております。（<span class="highlight">※アギトじゃありません</span>）</li>
+      <li><strong>職業：</strong>学生</li>
+      <li><strong>基本の活動：</strong>音楽制作、物語を作ったりなど（雑）<br>
+      おいおい広い範囲で公開していこうと思います。まあまあ広い範囲で活動してます。</li>
+      <li><strong>性格：</strong>暗め、弱気、ネガティブ</li>
+    </ul>
+
+    <h2>制作している曲や物語について</h2>
+    <p>ここからはどのような曲などを制作しているかを詳細に話していきます。</p>
+    <p>曲だと音楽制作AIアプリ<strong>「SUNO」</strong>を使用した制作を主としております。</p>
+    <p>物語などでは<strong>「シャインイーター」</strong>や、<strong>「ホープブレイカー」</strong>などの意味わからん作品を作っております。<br>
+    そこら辺は追々あげていくのでよろしくお願いします。</p>
+
+    <h2>アギド (agido_0122) のSUNOでの活動状況</h2>
+    <div class="stats-grid">
+      <div class="stat-box">
+        <span class="stat-label">総再生回数</span>
+        <span class="stat-value">約5.5K</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">曲数</span>
+        <span class="stat-value">約50曲</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">フォロワー</span>
+        <span class="stat-value">約15人ほど</span>
+      </div>
+    </div>
+    <p>これからも応援よろしくお願いします！<br>
+    僕のページはこちらです：<br>
+    <a href="https://suno.com/@agido_0122" target="_blank" rel="noopener noreferrer">https://suno.com/@agido_0122</a></p>
+
+    <p class="date">2026年12月13日</p>
+
+    <h2>使う・出させてもらったアプリ、ソフト</h2>
+    <p><a href="https://suno.com" target="_blank" rel="noopener noreferrer">https://suno.com</a></p>
+  </div>
+</body>
+</html>
